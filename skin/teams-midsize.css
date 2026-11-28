@@ -1,0 +1,79 @@
+#outer #dashboard,
+#outer #dashboard.own {
+  width: 280px;
+}
+
+#outer #dashboard ~ #main,
+#outer #main.dashboard {
+  margin-left: 280px;
+}
+
+#outer #inner:has(#dashboard) + #footer {
+  margin-left: 348px;
+}
+
+#outer #header .primary li.search {
+  width: 54%;
+  min-width: 0;
+}
+
+#outer #main,
+#outer #main.docs.index:not(.faq):not(.guideline),
+#outer #main.dashboard {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+#outer #main > h2.heading:first-of-type,
+#outer #main ul.work.navigation.actions {
+  margin-left: -20px;
+  margin-right: -20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+#outer #main.works-show ul.work.navigation.actions,
+#outer #main.chapters-show ul.work.navigation.actions,
+#outer #main.filtered:not(.dashboard) form.filters {
+  width: 280px;
+}
+
+#outer #main.works-show,
+#outer #main.chapters-show,
+#outer #main.filtered:not(.dashboard) {
+  margin-left: 280px;
+}
+
+#outer #inner:has(#main.works-show) + #footer,
+#outer #inner:has(#main.chapters-show) + #footer,
+#outer #inner:has(#main.filtered:not(.dashboard)) + #footer {
+  margin-left: 348px;
+}
+
+#outer #main.works-show::before,
+#outer #main.chapters-show::before {
+  margin-left: -20px;
+  margin-right: -20px;
+  padding-left: 64px;
+  background-position: 20px 14px;
+}
+
+#outer #main.works-show #workskin .preface h2.title,
+#outer #main.chapters-show #workskin .preface h2.title {
+  width: 240px;
+}
+
+#outer #main.works-show::after,
+#outer #main.chapters-show::after {
+  left: 502px;
+}
+
+#outer #main.works-show #workskin::before,
+#outer #main.chapters-show #workskin::before {
+  left: 554px;
+}
+
+#outer #main.works-show #feedback::before,
+#outer #main.chapters-show #feedback::before {
+  content: "\e714";
+}

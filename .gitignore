@@ -1,0 +1,21 @@
+# projects
+test/
+tools/
+docs/ 
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# os
+.DS_Store
+Thumbs.db
+desktop.ini

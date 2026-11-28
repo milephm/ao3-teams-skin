@@ -1,0 +1,220 @@
+body {
+  color-scheme: dark;
+  --tm-chrome: #0a0a0a;
+  --tm-chrome-hover: rgba(255,255,255,0.06);
+  --tm-chrome-divider: #1d1d1d;
+  --tm-pane: #141414;
+  --tm-pane-hover: #292929;
+  --tm-pane-selected: #292929;
+  --tm-pane-edge: #232323;
+  --tm-canvas: #1f1f1f;
+  --tm-card: #292929;
+  --tm-bubble: #292929;
+  --tm-bubble-own: #2f2f4a;
+  --tm-hover: #3d3d3d;
+  --tm-pressed: #1f1f1f;
+  --tm-selected: #383838;
+  --tm-fg1: #ffffff;
+  --tm-fg2: #d6d6d6;
+  --tm-fg3: #adadad;
+  --tm-fg-on-brand: #ffffff;
+  --tm-brand: #4f52b2;
+  --tm-brand-hover: #5b5fc7;
+  --tm-brand-pressed: #383966;
+  --tm-brand-fg: #7f85f5;
+  --tm-brand-bg2: #2f2f4a;
+  --tm-brand-stroke: #7579eb;
+  --tm-link: #7f85f5;
+  --tm-link-hover: #9299f7;
+  --tm-stroke1: #666666;
+  --tm-stroke1-hover: #757575;
+  --tm-stroke2: #525252;
+  --tm-stroke3: #3d3d3d;
+  --tm-stroke-accessible: #adadad;
+  --tm-danger: #e37d80;
+  --tm-danger-bg: rgba(209,52,56,0.16);
+  --tm-danger-border: rgba(227,125,128,0.45);
+  --tm-warning-bg: rgba(247,99,12,0.16);
+  --tm-warning-border: rgba(250,155,98,0.45);
+  --tm-success-bg: rgba(19,161,14,0.16);
+  --tm-success-border: rgba(84,176,84,0.45);
+  --tm-shadow2: 0 0 2px rgba(0,0,0,0.24), 0 1px 2px rgba(0,0,0,0.28);
+  --tm-shadow4: 0 0 2px rgba(0,0,0,0.24), 0 2px 4px rgba(0,0,0,0.28);
+  --tm-shadow16: 0 0 2px rgba(0,0,0,0.24), 0 8px 16px rgba(0,0,0,0.28);
+  --tm-shadow28: 0 0 8px rgba(0,0,0,0.24), 0 14px 28px rgba(0,0,0,0.28);
+  --tm-search-shadow: none;
+  --tm-search-bg: #242424;
+  --tm-search-border: #363636;
+  --tm-canvas-edge: #232323;
+  --tm-card-shadow: 0 0 2px rgba(0,0,0,0.24), 0 1px 2px rgba(0,0,0,0.28);
+  --tm-highlight-bg: #3d3e78;
+  --tm-highlight-fg: #ffffff;
+  --tm-channel-pane: #1f1f1f;
+  --tm-channel-hover: #242424;
+  --tm-post-divider: #191919;
+  --tm-scrollbar: #616161;
+}
+
+#outer #header ul.primary > li > a[href*="/menu/fandoms"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/adadad/conference-call.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/browse"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/adadad/appointment-reminders.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/search"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/adadad/chat-message.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/about"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/adadad/plus-2-math.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/fandoms"]:hover::before,
+#outer #header ul.primary > li > a[href*="/menu/fandoms"]:focus::before,
+#outer #header ul.primary > li.dropdown:hover > a[href*="/menu/fandoms"]::before,
+#outer #header ul.primary > li.open > a[href*="/menu/fandoms"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/7f85f5/conference-call.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/browse"]:hover::before,
+#outer #header ul.primary > li > a[href*="/menu/browse"]:focus::before,
+#outer #header ul.primary > li.dropdown:hover > a[href*="/menu/browse"]::before,
+#outer #header ul.primary > li.open > a[href*="/menu/browse"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/7f85f5/appointment-reminders.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/search"]:hover::before,
+#outer #header ul.primary > li > a[href*="/menu/search"]:focus::before,
+#outer #header ul.primary > li.dropdown:hover > a[href*="/menu/search"]::before,
+#outer #header ul.primary > li.open > a[href*="/menu/search"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/7f85f5/chat-message.png);
+}
+
+#outer #header ul.primary > li > a[href*="/menu/about"]:hover::before,
+#outer #header ul.primary > li > a[href*="/menu/about"]:focus::before,
+#outer #header ul.primary > li.dropdown:hover > a[href*="/menu/about"]::before,
+#outer #header ul.primary > li.open > a[href*="/menu/about"]::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/7f85f5/plus-2-math.png);
+}
+
+/* icons (dark) */
+
+#outer #header::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/ffffff/circled-menu.png);
+}
+
+#outer #header .primary li.search::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/adadad/search.png);
+}
+
+#outer #header #greeting .user > li > a::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/ffffff/more.png);
+}
+
+#outer #header #greeting .user > li:nth-child(2) > a::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/plus-math.png);
+}
+
+#outer #header #greeting .user > li:last-child > a::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/exit.png);
+}
+
+#outer #dashboard li a::before,
+#outer #dashboard li span.current::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/chat-message.png);
+}
+
+#outer #dashboard li a[href$="/profile"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/user.png); }
+
+#outer #dashboard li a[href$="/preferences"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/settings.png); }
+
+#outer #dashboard li a[href$="/skins"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/paint-palette.png); }
+
+#outer #dashboard li a[href$="/pseuds"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/conference-call.png); }
+
+#outer #dashboard li a[href$="/works"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/document.png); }
+
+#outer #dashboard li a[href$="/drafts"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/edit.png); }
+
+#outer #dashboard li a[href$="/series"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/books.png); }
+
+#outer #dashboard li a[href$="/bookmarks"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/bookmark-ribbon.png); }
+
+#outer #dashboard li a[href$="/collections"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/folder-invoices.png); }
+
+#outer #dashboard li a[href$="/inbox"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/new-post.png); }
+
+#outer #dashboard li a[href$="/readings"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/time-machine.png); }
+
+#outer #dashboard li a[href$="/subscriptions"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/appointment-reminders.png); }
+
+#outer #dashboard li a[href$="/signups"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/list.png); }
+
+#outer #dashboard li a[href$="/assignments"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/list.png); }
+
+#outer #dashboard li a[href$="/claims"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/checkmark.png); }
+
+#outer #dashboard li a[href$="/related_works"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/link.png); }
+
+#outer #dashboard li a[href$="/stats"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/combo-chart.png); }
+
+#outer #dashboard li a[href$="/gifts"]::before { background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/gift.png); }
+
+#outer p.kudos::before {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/e37d80/like.png);
+}
+
+#outer .splash .module h3.heading::before,
+#outer .splash .module > h3::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/expand-arrow.png);
+}
+
+#outer .splash .favorite li::after,
+#outer .splash .browse li::after {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/d6d6d6/more.png);
+}
+
+#outer form.filters .expander::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/d6d6d6/forward.png);
+}
+
+#outer form.filters .expanded .expander::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/d6d6d6/expand-arrow.png);
+}
+
+#outer #main.works-show #workskin .preface h3.byline::before,
+#outer #main.chapters-show #workskin .preface h3.byline::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/7f85f5/user.png);
+}
+
+#outer #main.works-show ul.work.navigation.actions::after,
+#outer #main.chapters-show ul.work.navigation.actions::after {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/back.png);
+}
+
+#outer #main.works-show ul.work.navigation.actions > li:last-child::after,
+#outer #main.chapters-show ul.work.navigation.actions > li:last-child::after {
+  background-image: url(https://img.icons8.com/fluency-systems-filled/48/d6d6d6/sort-down.png);
+}
+
+#outer #main.works-show #workskin .preface h2.title::after,
+#outer #main.chapters-show #workskin .preface h2.title::after {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/d6d6d6/more.png);
+}
+
+#outer #main.works-show #feedback::before,
+#outer #main.chapters-show #feedback::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/video-call.png), url(https://img.icons8.com/fluency-systems-regular/48/ffffff/expand-arrow.png);
+}
+
+#outer #main.works-show #feedback::after,
+#outer #main.chapters-show #feedback::after {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/search.png), url(https://img.icons8.com/fluency-systems-regular/48/ffffff/open-pane.png), url(https://img.icons8.com/fluency-systems-regular/48/ffffff/more.png);
+}
+
+#outer #main.works-show dl.work.meta dd.relationship li:first-child a.tag::before,
+#outer #main.chapters-show dl.work.meta dd.relationship li:first-child a.tag::before {
+  background-image: url(https://img.icons8.com/fluency-systems-regular/48/ffffff/back.png);
+}

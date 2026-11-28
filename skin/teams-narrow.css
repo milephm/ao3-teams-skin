@@ -1,0 +1,544 @@
+#outer {
+  padding-bottom: 56px;
+}
+
+#outer #header ul.primary {
+  top: auto;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 56px;
+  padding: 0;
+  flex-direction: row;
+  justify-content: space-around;
+  box-shadow: inset 0 1px 0 var(--tm-chrome-divider);
+}
+
+#outer #header ul.primary > li > a:hover::after,
+#outer #header ul.primary > li.dropdown:hover > a::after,
+#outer #header ul.primary > li.open > a::after,
+#outer #header ul.primary > li > a:focus::after {
+  top: 0;
+  left: 18px;
+  width: 32px;
+  height: 2px;
+}
+
+#outer #header ul.primary .menu {
+  left: 0;
+  top: auto;
+  bottom: 60px;
+  width: 220px;
+}
+
+#outer #header ul.primary > li:last-of-type .menu,
+#outer #header ul.primary > li:nth-last-of-type(2) .menu {
+  left: auto;
+  right: 0;
+}
+
+#outer #header .primary li.search {
+  left: 112px;
+  right: 160px;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  transform: none;
+}
+
+#outer #header #search .text {
+  width: 100%;
+}
+
+#outer #inner {
+  margin-left: 0;
+}
+
+#outer #footer,
+#outer #inner:has(#dashboard) + #footer {
+  margin-left: 0;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+#outer #inner {
+  box-shadow: none;
+}
+
+#outer .splash .favorite li,
+#outer .splash .browse li,
+#outer .splash .news li.post {
+  width: 100%;
+}
+
+#outer #main.docs.index:not(.faq):not(.guideline)::before {
+  margin-left: -12px;
+  margin-right: -12px;
+  padding-left: 12px;
+}
+
+#outer #dashboard,
+#outer #dashboard.own {
+  position: static;
+  width: auto;
+  height: auto;
+  box-shadow: none;
+  border-bottom: 1px solid var(--tm-stroke2);
+  display: flex;
+  flex-wrap: nowrap;
+  padding: 8px 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+#outer #dashboard::before {
+  content: none;
+  display: none;
+}
+
+#outer #dashboard ul {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  margin: 0 6px 0 0;
+  padding: 0 6px 0 0;
+  border-right: 1px solid var(--tm-stroke2);
+}
+
+#outer #dashboard ul:last-of-type {
+  margin-right: 0;
+  padding-right: 0;
+  border-right: none;
+}
+
+#outer #dashboard li {
+  flex-shrink: 0;
+  width: auto;
+  padding: 0;
+  margin: 0 6px 0 0;
+}
+
+#outer #dashboard li:last-child {
+  margin-right: 0;
+}
+
+#outer #dashboard li a,
+#outer #dashboard li span.current {
+  height: 32px;
+  padding: 0 12px 0 34px;
+  border: 1px solid var(--tm-stroke2);
+  border-radius: 16px;
+  font-size: 13px;
+  line-height: 30px;
+}
+
+#outer #dashboard li a::before,
+#outer #dashboard li span.current::before {
+  top: 3px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  background-size: 14px 14px;
+}
+
+#outer #dashboard li span.current {
+  border-color: var(--tm-brand);
+}
+
+#outer #dashboard .secondary {
+  display: none;
+}
+
+#outer #dashboard ~ #main,
+#outer #main.dashboard {
+  margin-left: 0;
+}
+
+#outer #main,
+#outer #main.docs.index:not(.faq):not(.guideline),
+#outer #main.dashboard {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+#outer #main > h2.heading:first-of-type,
+#outer #main ul.work.navigation.actions {
+  margin-left: -12px;
+  margin-right: -12px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+#outer li.blurb,
+#outer .blurb .blurb,
+#outer div.comment,
+#outer li.comment,
+#outer .thread .even,
+#outer .thread .odd {
+  margin-left: 0;
+}
+
+#outer .blurb ul.required-tags,
+#outer #main.filtered:not(.dashboard) .blurb ul.required-tags {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  left: auto;
+  float: none;
+  margin: 0;
+  transform: scale(0.6);
+  transform-origin: 100% 0;
+}
+
+#outer .blurb .header .heading,
+#outer .blurb h5.fandoms,
+#outer #main.filtered:not(.dashboard) .blurb .header .heading,
+#outer #main.filtered:not(.dashboard) .blurb h5.fandoms {
+  margin-left: 0;
+  margin-right: 40px;
+}
+
+#outer .blurb .header ul.tags {
+  margin-right: 0;
+}
+
+#outer #main.filtered:not(.dashboard) li.blurb {
+  padding: 12px;
+}
+
+#outer #main.filtered:not(.dashboard) .blurb .header {
+  min-height: 0;
+  margin-bottom: 4px;
+}
+
+#outer .blurb .datetime,
+#outer #main.filtered:not(.dashboard) .blurb .datetime {
+  position: static;
+  display: block;
+  margin: 2px 0 0;
+}
+
+#outer .blurb dl.stats,
+#outer #main.filtered:not(.dashboard) .blurb dl.stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  text-align: left;
+}
+
+#outer .blurb dl.stats dt {
+  flex: 0 0 24%;
+  margin: 0;
+  padding: 2px 0;
+}
+
+#outer .blurb dl.stats dd,
+#outer #main.filtered:not(.dashboard) .blurb dl.stats dd {
+  flex: 0 0 26%;
+  margin: 0;
+  padding: 2px 0;
+  border: none;
+  border-radius: 0;
+}
+
+#outer .comment div.icon {
+  position: static;
+  float: left;
+  margin: 0 8px 4px 0;
+}
+
+#outer .thread .thread {
+  margin-left: 16px;
+}
+
+#outer #admin-banner {
+  left: 12px;
+  right: 12px;
+  bottom: 68px;
+  width: auto;
+}
+
+#outer li.blurb .header .icon,
+#outer .index .picture .icon {
+  position: static;
+  float: right;
+  margin: 0 -18px -18px 8px;
+}
+
+#outer #main.works-show,
+#outer #main.chapters-show,
+#outer #main.filtered:not(.dashboard) {
+  margin-left: 0;
+}
+
+#outer #main.works-show ul.work.navigation.actions,
+#outer #main.chapters-show ul.work.navigation.actions,
+#outer #main.filtered:not(.dashboard) form.filters {
+  position: static;
+  width: auto;
+  margin: 0 -12px 16px;
+  box-shadow: none;
+}
+
+#outer #main.works-show ul.work.navigation.actions::before,
+#outer #main.chapters-show ul.work.navigation.actions::before {
+  display: none;
+}
+
+#outer #main.works-show ul.work.navigation.actions > li,
+#outer #main.chapters-show ul.work.navigation.actions > li {
+  display: inline-block;
+}
+
+#outer #inner:has(#main.works-show) + #footer,
+#outer #inner:has(#main.chapters-show) + #footer,
+#outer #inner:has(#main.filtered:not(.dashboard)) + #footer {
+  margin-left: 0;
+}
+
+#outer #main.works-show::before,
+#outer #main.chapters-show::before {
+  margin-left: -12px;
+  margin-right: -12px;
+  padding-left: 56px;
+  background-position: 12px 14px;
+}
+
+#outer #main.inbox-show form#inbox-filters dl {
+  height: auto;
+  flex-wrap: nowrap;
+}
+
+#outer #main.inbox-show form#inbox-filters dt,
+#outer #main.inbox-show form#inbox-filters dd {
+  width: auto;
+}
+
+#outer #main.inbox-show form#inbox-filters dd {
+  margin-bottom: 8px;
+}
+
+#outer #main.inbox-show form#inbox-filters dd.submit {
+  height: auto;
+}
+
+#outer #main.works-show::after,
+#outer #main.chapters-show::after,
+#outer #main.works-show #workskin::before,
+#outer #main.chapters-show #workskin::before,
+#outer #main.works-show #feedback::before,
+#outer #main.chapters-show #feedback::before,
+#outer #main.works-show #feedback::after,
+#outer #main.chapters-show #feedback::after,
+#outer #main.works-show ul.work.navigation.actions::after,
+#outer #main.chapters-show ul.work.navigation.actions::after,
+#outer #main.works-show #workskin .preface h2.title::after,
+#outer #main.chapters-show #workskin .preface h2.title::after {
+  content: none;
+  display: none;
+}
+
+#outer #main.works-show ul.work.navigation.actions,
+#outer #main.chapters-show ul.work.navigation.actions {
+  padding-top: 8px;
+}
+
+#outer #main.works-show #workskin .preface h2.title,
+#outer #main.chapters-show #workskin .preface h2.title {
+  position: static;
+  width: auto;
+  max-height: none;
+  padding: 0;
+  overflow: visible;
+  white-space: normal;
+}
+
+#outer #main.works-show dl.work.meta dd.relationship li:first-child a.tag,
+#outer #main.chapters-show dl.work.meta dd.relationship li:first-child a.tag {
+  position: static;
+  display: inline;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  color: var(--tm-link);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+#outer #main.works-show dl.work.meta dd.relationship li:first-child a.tag::before,
+#outer #main.chapters-show dl.work.meta dd.relationship li:first-child a.tag::before {
+  content: none;
+}
+
+#outer #main.works-show dl.work.meta dd.relationship li:first-child:not(:last-child)::after,
+#outer #main.chapters-show dl.work.meta dd.relationship li:first-child:not(:last-child)::after {
+  content: ", ";
+}
+
+#outer .splash .favorite li,
+#outer .splash .browse li {
+  margin-bottom: 8px;
+}
+
+#outer .splash .favorite li a,
+#outer .splash .favorite li:nth-of-type(odd) a,
+#outer .splash .browse li a {
+  align-items: center;
+  height: auto;
+  min-height: 56px;
+  padding: 8px 40px 8px 8px;
+}
+
+#outer .splash .favorite li a::before,
+#outer .splash .browse li a::before {
+  width: 40px;
+  height: 40px;
+  background-size: 18px 18px;
+}
+
+#outer .splash .favorite li::after,
+#outer .splash .browse li::after {
+  top: 18px;
+}
+
+#outer fieldset,
+#outer form dl {
+  margin-left: 0;
+  margin-right: 0;
+  padding: 8px;
+}
+
+#outer fieldset fieldset,
+#outer fieldset dl dl,
+#outer fieldset fieldset dl {
+  margin-left: 0;
+  margin-right: 0;
+  padding: 6px;
+}
+
+#outer #main input[type="text"],
+#outer #main input[type="email"],
+#outer #main input[type="password"],
+#outer #main input[type="search"],
+#outer #main input[type="url"],
+#outer #main input[type="number"],
+#outer #main textarea,
+#outer #main select,
+#outer #header #search .text {
+  font-size: 16px;
+}
+
+#outer #main input[type="text"],
+#outer #main input[type="email"],
+#outer #main input[type="password"],
+#outer #main input[type="search"],
+#outer #main input[type="url"],
+#outer #main textarea,
+#outer #main select {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#outer #main.works-show #feedback li.comment,
+#outer #main.chapters-show #feedback li.comment,
+#outer #main.works-show #feedback .thread .even,
+#outer #main.chapters-show #feedback .thread .odd,
+#outer #main.works-show #feedback .thread .odd,
+#outer #main.chapters-show #feedback .thread .even {
+  padding: 8px 12px 8px 44px;
+}
+
+#outer #main.works-show #feedback .comment div.icon,
+#outer #main.chapters-show #feedback .comment div.icon {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  float: none;
+  margin: 0;
+}
+
+#outer #main.works-show #feedback .thread .thread,
+#outer #main.chapters-show #feedback .thread .thread {
+  margin-left: 12px;
+}
+
+#outer.filtering {
+  right: 0;
+}
+
+#outer.filtering #main.filtered form.filters {
+  position: fixed;
+  top: 48px;
+  right: 0;
+  bottom: 56px;
+  left: 0;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0 16px 16px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  border: none;
+  border-radius: 0;
+  background: var(--tm-pane);
+  box-shadow: none;
+  z-index: 500;
+}
+
+#outer.filtering #main.filtered form.filters p.narrow-shown {
+  position: static;
+  margin: 0;
+}
+
+#outer.filtering #main form.filters #leave_filters {
+  position: fixed;
+  top: 62px;
+  right: 12px;
+  bottom: auto;
+  left: auto;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--tm-fg1);
+  font-size: 0;
+  line-height: 0;
+  text-decoration: none;
+  overflow: hidden;
+  z-index: 501;
+}
+
+#outer.filtering #main form.filters #leave_filters::before {
+  content: "\00d7";
+  display: block;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 26px;
+  line-height: 32px;
+  text-align: center;
+}
+
+#outer.filtering #main form.filters #leave_filters:hover,
+#outer.filtering #main form.filters #leave_filters:focus {
+  background: var(--tm-pane-hover);
+}
+
+#outer #go_to_filters {
+  border-color: var(--tm-brand);
+  color: var(--tm-brand-fg);
+  font-weight: 600;
+}
+
+#outer #main.inbox-show form#inbox-filters {
+  position: static;
+  top: auto;
+  right: auto;
+  width: auto;
+  max-width: none;
+  margin: 16px 0 0;
+}
