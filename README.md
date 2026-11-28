@@ -1,6 +1,6 @@
 # microsoft teams ao3 site skin
 
-top ten ways to distract urself from the impending doom. 
+<img src="preview.jpg" alt="AO3 skin preview" width="100%" />
 
 ## quick install
 ### for pc:
@@ -21,9 +21,9 @@ same steps, but use `single-install/teams-mobile-dark.css` or `single-install/te
 
 ## full install
 
-1. **Create three skins:** `Teams Base`, `Teams Midsize` and `Teams Narrow`. for each, go to **Dashboard -> Skins -> Create Site Skin** and:
-   - paste the matching file;
-   - under **Advanced**, set **What it does** to *add on to archive skin*;
+1. go to **Dashboard -> Skins -> Create Site Skin** and create three skins: `Teams Base`, `Teams Midsize` and `Teams Narrow` by:
+   - copy and paste matching file from `skin/` folder 
+   - under **Advanced**, set **What it does** to *add on to archive skin*
    - under **Media**, tick **only** the media listed from the table below. 
 
 | file | Media (choose @media) |
@@ -35,15 +35,11 @@ same steps, but use `single-install/teams-mobile-dark.css` or `single-install/te
    - paste `teams-dark.css`;
    - set **Media** to `(prefers-color-scheme: dark)` only;
    - under **Advanced -> Parent Skins**, add in this order: `Teams Base`, `Teams Midsize`, `Teams Narrow`.
-   ![alt text](settings.png)
+   <img src="settings.png" alt="Ao3 settings" width="100%" />
 
 3. click **use** on `Teams`.
 
 dark mode follows your system setting. to always use dark, set the `Teams` skin's media to `all`.
-
-## updating
-
-manual paste for now...
 
 ## notes
 
