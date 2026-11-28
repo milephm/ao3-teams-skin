@@ -1,4 +1,4 @@
-# microsoft teams ao3 Site Skin
+# microsoft teams ao3 site skin
 
 top ten ways to distract urself from the impending doom. 
 
@@ -35,7 +35,7 @@ same steps, but use `single-install/teams-mobile-dark.css` or `single-install/te
    - paste `teams-dark.css`;
    - set **Media** to `(prefers-color-scheme: dark)` only;
    - under **Advanced -> Parent Skins**, add in this order: `Teams Base`, `Teams Midsize`, `Teams Narrow`.
-   ![alt text](image.png)
+   ![alt text](settings.png)
 
 3. click **use** on `Teams`.
 
